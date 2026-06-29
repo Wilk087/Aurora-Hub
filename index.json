@@ -1,0 +1,62 @@
+{
+  "updatedAt": "2026-06-29T00:00:00Z",
+  "plugins": [
+    {
+      "id": "album-link-share",
+      "name": "album.link Share",
+      "author": "Wilk087",
+      "description": "Share songs and albums via album.link / song.link — adds a Share submenu to right-click menus.",
+      "version": "1.0.0",
+      "tags": ["sharing", "utility"],
+      "downloadUrl": "https://cdn.jsdelivr.net/gh/Wilk087/Aurora-Hub@main/plugins/album-link-share.zip",
+      "homepageUrl": "https://github.com/Wilk087/Aurora-Hub"
+    },
+    {
+      "id": "genius-lyrics",
+      "name": "Genius Lyrics",
+      "author": "Wilk087",
+      "description": "See Genius annotations for selected lyrics in the immersive view. Right-click lyric lines to select them, then read the explanations in the side panel.",
+      "version": "1.0.0",
+      "tags": ["lyrics", "genius", "annotations"],
+      "downloadUrl": "https://cdn.jsdelivr.net/gh/Wilk087/Aurora-Hub@main/plugins/genius-lyrics.zip",
+      "homepageUrl": "https://github.com/Wilk087/Aurora-Hub"
+    },
+    {
+      "id": "playbar-quality-badge",
+      "name": "Playbar Quality Badge",
+      "author": "Wilk087",
+      "description": "Adds audio format information and Hi-Res badges to the playbar and immersive mode.",
+      "version": "1.1.0",
+      "tags": ["audio", "quality", "hi-res"],
+      "downloadUrl": "https://cdn.jsdelivr.net/gh/Wilk087/Aurora-Hub@main/plugins/playbar-quality-badge.zip",
+      "homepageUrl": "https://github.com/Wilk087/Aurora-Hub"
+    },
+    {
+      "id": "adaptive-theme-builder",
+      "name": "Adaptive Theme Builder",
+      "author": "Wilk087",
+      "description": "Dynamically tints the entire UI to match the current adaptive accent color.",
+      "version": "1.0.0",
+      "tags": ["theme", "adaptive", "accent", "dynamic"],
+      "downloadUrl": "https://cdn.jsdelivr.net/gh/Wilk087/Aurora-Hub@main/plugins/adaptive-theme-builder.zip",
+      "homepageUrl": "https://github.com/Wilk087/Aurora-Hub"
+    }
+  ],
+  "themes": [
+    {
+      "id": "aurora-light",
+      "name": "Aurora Light",
+      "author": "Wilk087",
+      "description": "A clean light mode theme — full colour inversion including immersive mode customisation.",
+      "version": "1.1.0",
+      "tags": ["light", "minimal"],
+      "downloadUrl": "https://cdn.jsdelivr.net/gh/Wilk087/Aurora-Hub@main/themes/aurora-light.json",
+      "homepageUrl": "https://github.com/Wilk087/Aurora-Hub",
+      "preview": {
+        "accent": "124 58 237",
+        "bg": "245 245 245"
+      }
+    }
+  ]
+}
+

@@ -1,0 +1,21 @@
+{
+  "id": "adaptive-theme-builder",
+  "name": "Adaptive Theme Builder",
+  "version": "1.0.0",
+  "author": "Wilk087",
+  "main": "main.js",
+  "description": "Dynamically tints the entire UI to match the current adaptive accent color.",
+  "hooks": [
+    "onActivate",
+    "onDeactivate",
+    "onTrackChange"
+  ],
+  "settingsSchema": {
+    "tintStrength": {
+      "type": "number",
+      "label": "Theme Tint Strength (%)",
+      "description": "How much of the accent color to mix into the dark backgrounds (0-100).",
+      "default": 12
+    }
+  }
+}
