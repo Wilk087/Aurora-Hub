@@ -34,7 +34,7 @@ The `downloadUrl` should point directly to the `.json` file.
 
 ## index.json schema
 
-\`\`\`json
+```json
 {
   "updatedAt": "ISO 8601 timestamp",
   "plugins": [
@@ -51,7 +51,7 @@ The `downloadUrl` should point directly to the `.json` file.
   ],
   "themes": [ /* same shape */ ]
 }
-\`\`\`
+```
 
 ## Disclaimer
 
